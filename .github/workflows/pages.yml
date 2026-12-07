@@ -3,7 +3,7 @@ on:
   push:
     branches: [main]
     paths:
-      - 'sadaqa-jariya.zip'
+      - 'sadaqa-jariya-v2.zip'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
 permissions:
@@ -25,7 +25,7 @@ jobs:
         run: |
           rm -rf site
           mkdir -p site
-          unzip -o sadaqa-jariya.zip -d site
+          unzip -o sadaqa-jariya-v2.zip -d site
           ls site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
